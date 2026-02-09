@@ -1,0 +1,41 @@
+name: devdocs
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Supabase for backend API integration and authentication
+  supabase_flutter: ^2.0.0
+  
+  # HTTP client
+  http: ^1.1.0
+  
+  # State management
+  provider: ^6.0.0
+  
+  # Network connectivity
+  connectivity_plus: ^5.0.2
+  
+  # Secure storage for tokens
+  flutter_secure_storage: ^9.0.0
+  
+  # UI packages
+  google_fonts: ^6.2.1
+  
+  # Utilities
+  shared_preferences: ^2.2.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
